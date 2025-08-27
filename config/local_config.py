@@ -1,0 +1,10 @@
+from os import getenv
+
+
+TOKEN = getenv("TESTING_BOT_TOKEN")
+WEB_SERVER_HOST = "127.0.0.1"
+WEB_SERVER_PORT = 8083
+WEBHOOK_PATH = "/webhook"
+WEBHOOK_SECRET = "my-secret"
+BASE_WEBHOOK_URL = "https://f244-195-238-110-150.ngrok.io"
+BOT_CHAT_ID = 605676610
